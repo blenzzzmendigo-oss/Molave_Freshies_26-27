@@ -1,0 +1,815 @@
+@import url(fontawesome-all.min.css);
+@import url("https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic,800,800italic");
+
+/* Base reset & typography */
+html {
+	box-sizing: border-box;
+	scroll-behavior: smooth;
+}
+
+*, *::before, *::after {
+	box-sizing: inherit;
+}
+
+html, body {
+	margin: 0;
+	padding: 0;
+	width: 100%;
+	min-height: 100%;
+	background-color: #071921;
+	color: #eef7f6;
+	font-family: "Open Sans", Helvetica, sans-serif;
+	font-size: 14pt;
+	line-height: 1.65;
+	letter-spacing: 0.05em;
+}
+
+body.is-preload *, body.is-preload *::before, body.is-preload *::after {
+	animation: none !important;
+	transition: none !important;
+}
+
+h1, h2, h3, h4 {
+	color: #ffffff;
+	font-weight: 800;
+	letter-spacing: 0.18em;
+	text-transform: uppercase;
+	margin: 0 0 0.75em 0;
+}
+
+p {
+	margin: 0 0 1.4em 0;
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
+
+/* Shared cosmic blue-and-green canvas */
+#page-wrapper {
+	position: relative;
+	min-height: 100vh;
+	background-color: #071921;
+	background-image: url("../../images/Nebula.jpg");
+	background-size: cover;
+	background-position: center;
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+}
+
+/* Header */
+#header {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 3.4em;
+	line-height: 3.4em;
+	padding: 0 1.5em;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background: rgba(7, 25, 33, 0.84);
+	backdrop-filter: blur(8px);
+	border-bottom: 1px solid rgba(153, 246, 228, 0.14);
+	z-index: 1000;
+}
+
+#header h1 {
+	font-size: 0.9em;
+	margin: 0;
+	letter-spacing: 0.2em;
+}
+
+#nav ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.menuToggle {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5em;
+	font-size: 0.82em;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.18em;
+}
+
+.menuToggle::after {
+	content: "\f0c9";
+	font-family: "Font Awesome 5 Free";
+	font-weight: 900;
+}
+
+/* Banner */
+#banner {
+	position: relative;
+	min-height: 100vh;
+	padding: 6.5em 2em 4.5em 2em;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+	text-align: center;
+}
+
+#banner .inner {
+	position: relative;
+	z-index: 3;
+	max-width: 39rem;
+	width: 100%;
+}
+
+.bday-kicker {
+	font-size: 0.85em;
+	letter-spacing: 0.22em;
+	text-transform: uppercase;
+	color: #99f6e4;
+	margin-bottom: 0.8em;
+}
+
+#banner h2 {
+	font-size: clamp(1.7rem, 3vw, 2.5rem);
+	padding: 0.65em 0;
+	border-top: 2px solid rgba(255, 255, 255, 0.75);
+	border-bottom: 2px solid rgba(255, 255, 255, 0.75);
+}
+
+/* Wide Polaroid side photos */
+.banner-photo {
+	position: absolute;
+	top: 50%;
+	width: clamp(185px, 20vw, 295px);
+	padding: 10px 10px 24px 10px;
+	background: #f4f7f5;
+	border-radius: 3px;
+	box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+	z-index: 2;
+}
+
+.banner-left {
+	left: 2%;
+	transform: translateY(-50%) rotate(-2.5deg);
+}
+
+.banner-right {
+	right: 2%;
+	transform: translateY(-50%) rotate(2.5deg);
+}
+
+.banner-photo img {
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	object-fit: cover;
+	object-position: center;
+	display: block;
+	border-radius: 2px;
+}
+
+/* Buttons */
+.actions {
+	list-style: none;
+	padding: 0;
+	margin: 1.8em 0 0 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 0.85em;
+}
+
+.button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 14rem;
+	height: 3.1em;
+	padding: 0 1.8em;
+	border-radius: 3px;
+	border: 2px solid rgba(255, 255, 255, 0.72);
+	background: rgba(7, 25, 33, 0.45);
+	color: #ffffff;
+	font-size: 0.82em;
+	font-weight: 800;
+	letter-spacing: 0.2em;
+	text-transform: uppercase;
+	cursor: pointer;
+	transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.button:hover {
+	background: rgba(14, 165, 233, 0.28);
+	border-color: #7dd3fc;
+}
+
+.button.primary {
+	background: linear-gradient(135deg, #0d9488, #0284c7);
+	border-color: transparent;
+}
+
+.button.primary:hover {
+	background: linear-gradient(135deg, #14b8a6, #0ea5e9);
+	transform: translateY(-1px);
+}
+
+.button.large {
+	min-width: 17rem;
+	height: 3.4em;
+}
+
+#banner .more {
+	position: absolute;
+	bottom: 1.4em;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 3;
+	font-size: 0.78em;
+	letter-spacing: 0.22em;
+	text-transform: uppercase;
+	color: #bae6fd;
+}
+
+/* Section #one: Horizontal dormmate directory */
+.wrapper.style1.special {
+	padding: 5.5em 1.5em 4.5em 1.5em;
+	text-align: center;
+	background: rgba(5, 19, 26, 0.45);
+}
+
+.wrapper .inner {
+	max-width: 74rem;
+	margin: 0 auto;
+}
+
+header.major {
+	margin-bottom: 2.5em;
+}
+
+header.major h2 {
+	display: inline-block;
+	padding-bottom: 0.65em;
+	border-bottom: 2px solid rgba(153, 246, 228, 0.55);
+}
+
+.directory-strip {
+	display: flex;
+	flex-direction: row;
+	gap: 1rem;
+	overflow-x: auto;
+	padding: 0.5rem 0.25rem 1.25rem 0.25rem;
+	scroll-snap-type: x proximity;
+}
+
+.directory-card {
+	flex: 0 0 250px;
+	scroll-snap-align: start;
+	display: flex;
+	flex-direction: column;
+	padding: 0;
+	border: 1px solid rgba(153, 246, 228, 0.25);
+	border-radius: 6px;
+	overflow: hidden;
+	background: rgba(11, 45, 56, 0.72);
+	color: #ffffff;
+	text-align: left;
+	cursor: pointer;
+	transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.directory-card:hover {
+	transform: translateY(-4px);
+	border-color: #5eead4;
+	box-shadow: 0 14px 28px rgba(0, 0, 0, 0.35);
+}
+
+/* Horizontal photo framing */
+.directory-card img {
+	width: 100%;
+	aspect-ratio: 16 / 10;
+	object-fit: cover;
+	object-position: top center;
+	display: block;
+}
+
+.directory-meta {
+	padding: 0.85rem 1rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.2rem;
+}
+
+.directory-meta strong {
+	font-size: 0.95rem;
+	letter-spacing: 0.08em;
+}
+
+.directory-meta small {
+	color: #99f6e4;
+	font-size: 0.78rem;
+}
+
+.section-cta {
+	margin-top: 2.75rem;
+}
+
+/* Dormmate Lightbox Modal (shows full uncropped photo) */
+.member-modal {
+	display: none;
+	position: fixed;
+	inset: 0;
+	z-index: 2000;
+	align-items: center;
+	justify-content: center;
+	padding: 1.5rem;
+}
+
+.member-modal.is-open {
+	display: flex;
+}
+
+.member-modal-backdrop {
+	position: fixed;
+	inset: 0;
+	background: rgba(3, 12, 17, 0.85);
+	backdrop-filter: blur(6px);
+}
+
+.member-modal-card {
+	position: relative;
+	z-index: 2;
+	max-width: 52rem;
+	width: 100%;
+	background: #0b2630;
+	border: 1px solid rgba(153, 246, 228, 0.35);
+	border-radius: 8px;
+	overflow: hidden;
+	box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+}
+
+.member-modal-close {
+	position: absolute;
+	top: 0.65rem;
+	right: 0.85rem;
+	width: 2.4rem;
+	height: 2.4rem;
+	border: none;
+	border-radius: 50%;
+	background: rgba(7, 25, 33, 0.85);
+	color: #ffffff;
+	font-size: 1.5rem;
+	line-height: 1;
+	cursor: pointer;
+}
+
+#modal-photo {
+	width: 100%;
+	max-height: 70vh;
+	object-fit: contain;
+	background: #05131a;
+	display: block;
+}
+
+.member-modal-info {
+	padding: 1.25rem 1.5rem;
+}
+
+.modal-course {
+	color: #5eead4;
+	font-weight: 700;
+	margin-bottom: 0.4rem;
+}
+
+.modal-caption {
+	color: #dbeafe;
+	margin: 0;
+}
+
+/* Memories page */
+#main > header {
+	padding: 7.5em 2em 3.5em 2em;
+	text-align: center;
+}
+
+.memories-wrapper {
+	padding: 3em 1.5em 5em 1.5em;
+}
+
+.memories-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+	gap: 1.5rem;
+}
+
+.memory-card {
+	margin: 0;
+	background: rgba(11, 45, 56, 0.72);
+	border: 1px solid rgba(153, 246, 228, 0.22);
+	border-radius: 6px;
+	overflow: hidden;
+}
+
+.memory-card img {
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	object-fit: cover;
+	display: block;
+}
+
+.memory-card figcaption {
+	padding: 1rem 1.15rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.3rem;
+}
+
+.memory-card figcaption span {
+	color: #bae6fd;
+	font-size: 0.88rem;
+}
+
+/* Footer */
+#footer {
+	padding: 2.5em 1.5em;
+	text-align: center;
+	font-size: 0.82em;
+	color: rgba(238, 247, 246, 0.65);
+}
+
+#footer .copyright {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: flex;
+	justify-content: center;
+	gap: 1.25rem;
+	flex-wrap: wrap;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 1280px) {
+	#banner .inner {
+		max-width: 31rem;
+	}
+	.banner-photo {
+		width: clamp(150px, 17vw, 220px);
+	}
+}
+
+@media screen and (max-width: 980px) {
+	.banner-photo {
+		display: none;
+	}
+}
+
+#banner .inner {
+	max-width: 46rem;
+}
+
+#banner h2 {
+	font-size: clamp(1.35rem, 2.3vw, 2.15rem);
+	letter-spacing: 0.14em;
+	white-space: nowrap;
+}
+
+@media screen and (max-width: 1280px) {
+	#banner h2 {
+		font-size: clamp(1.15rem, 2vw, 1.65rem);
+		letter-spacing: 0.1em;
+	}
+}
+
+@media screen and (max-width: 736px) {
+	#banner h2 {
+		white-space: normal;
+	}
+}
+
+#menu {
+	position: fixed;
+	top: 0;
+	right: 0;
+	width: 18rem;
+	height: 100vh;
+	padding: 4.5em 2em 2em 2em;
+	background: #071921;
+	border-left: 1px solid rgba(153, 246, 228, 0.2);
+	transform: translateX(100%);
+	transition: transform 0.3s ease, visibility 0.3s ease;
+	visibility: hidden;
+	z-index: 2500;
+}
+
+body.is-menu-visible #menu {
+	transform: translateX(0);
+	visibility: visible;
+}
+
+#menu ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+#menu ul li {
+	border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+#menu ul li:first-child {
+	border-top: 0;
+}
+
+#menu ul li a {
+	display: block;
+	padding: 0.9em 0;
+	color: #eef7f6;
+}
+
+/* Shared blue & green solar system background for Banner (#banner) and Second Page (#one) */
+/* Shared solar system background for Banner (#banner) and Second Page (#one) */
+#page-wrapper {
+	position: relative;
+	min-height: 100vh;
+	background-color: #071921;
+	background-image: url("../../images/Nebula.jpg");
+	background-size: cover;
+	background-position: center;
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+}
+
+/* Keep #banner transparent so the solar system shows through */
+#banner {
+	background: transparent;
+}
+
+/* Subtle dark teal glass tint on #one so dormmate cards & text stay crisp */
+#one.wrapper.style1.special {
+	background: rgba(5, 19, 26, 0.58);
+	backdrop-filter: blur(2px);
+}
+
+#banner .inner,
+#banner .more,
+#one header.major {
+	text-shadow:
+		0 2px 6px rgba(0, 0, 0, 0.95),
+		0 0 16px rgba(0, 0, 0, 0.9),
+		0 0 28px rgba(0, 0, 0, 0.75);
+}
+
+#banner .inner p {
+	font-weight: 600;
+}
+
+/* Remove any full box from #banner .inner so only the title gets the frame */
+#banner .inner {
+	background: transparent;
+	backdrop-filter: none;
+	border: none;
+	box-shadow: none;
+	padding: 0;
+}
+
+/* Box / emphasis only around "Molave Freshies 26–27" in the banner */
+#banner .banner-title-box,
+#banner h2 {
+	display: inline-block;
+	background: rgba(4, 15, 20, 0.72);
+	backdrop-filter: blur(6px);
+	border: 1px solid rgba(153, 246, 228, 0.35);
+	border-radius: 12px;
+	padding: 0.65rem 1.6rem;
+	box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
+}
+
+/* Separate dark-glass box for the bottom caption */
+#banner .inner p.banner-caption {
+	display: inline-block;
+	max-width: 34rem;
+	margin: 1rem auto 1.5rem;
+	padding: 0.9rem 1.4rem;
+	background: rgba(4, 15, 20, 0.65);
+	backdrop-filter: blur(5px);
+	border: 1px solid rgba(153, 246, 228, 0.25);
+	border-radius: 10px;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+	font-weight: 700;
+	color: #f8fafc;
+	line-height: 1.6;
+}
+
+/* Keep the same crisp readability on the "LEARN MORE" / bottom prompt */
+#banner .more {
+	font-weight: 700;
+	text-shadow: 0 2px 10px rgba(0, 0, 0, 0.95);
+}
+
+/* Force white, readable text on memories.html cards */
+.memories-page .memory-card,
+.memories-page .memory-card strong,
+.memories-page .memory-card span,
+.memories-page .memory-card small {
+	color: #ffffff !important;
+}
+
+.memories-page .memory-card {
+	position: relative;
+	overflow: hidden;
+	background: rgba(7, 25, 33, 0.78);
+}
+
+.memories-page .memory-caption {
+	position: relative;
+	z-index: 2;
+	background: linear-gradient(to top, rgba(4, 15, 20, 0.92), rgba(4, 15, 20, 0.55));
+	text-shadow: 0 2px 8px rgba(0, 0, 0, 0.95);
+}
+
+.memories-page .memory-caption small {
+	color: #99f6e4 !important;
+}
+
+/* === Lightbox Modal: Full Photo + Video Support === */
+#album-modal .album-modal-card,
+#album-modal .member-modal-card {
+	width: auto;
+	max-width: min(92vw, 1100px);
+	max-height: 92vh;
+	overflow-y: auto;
+}
+
+#album-modal .album-stage {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	padding: 0.75rem;
+	box-sizing: border-box;
+}
+
+#album-modal #album-photo,
+#album-modal img,
+#album-modal #album-video {
+	width: auto !important;
+	height: auto !important;
+	max-width: 100% !important;
+	max-height: 75vh !important;
+	object-fit: contain !important;
+	transform: none !important;
+	display: block;
+	margin: 0 auto;
+	border-radius: 8px;
+}
+
+#album-modal #album-video {
+	background: #000000;
+}
+
+/* Hide the thumbnail strip at the bottom of the album modal */
+#album-modal .album-thumbs,
+#album-modal #album-thumbs {
+	display: none !important;
+}
+
+#album-modal .album-nav {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	z-index: 5;
+	background: rgba(4, 15, 20, 0.72);
+	color: #ffffff;
+	border: 1px solid rgba(153, 246, 228, 0.4);
+	border-radius: 999px;
+	width: 2.5rem;
+	height: 2.5rem;
+}
+
+#album-modal .album-prev { left: 0.75rem; }
+#album-modal .album-next { right: 0.75rem; }
+
+/* === Uniform Grid Cards for Both Images and Videos === */
+.memories-page .memories-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+	gap: 1.15rem;
+	align-items: stretch;
+}
+
+.memories-page .memory-card {
+	position: relative;
+	display: block;
+	width: 100%;
+	aspect-ratio: 4 / 5;
+	padding: 0;
+	border: 1px solid rgba(153, 246, 228, 0.25);
+	border-radius: 12px;
+	overflow: hidden;
+	background: rgba(7, 25, 33, 0.85);
+	text-align: left;
+	cursor: pointer;
+}
+
+.memories-page .memory-card > img,
+.memories-page .memory-card > video {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center;
+	display: block;
+	z-index: 1;
+}
+
+.memories-page .memory-caption {
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	z-index: 3;
+	display: block !important;
+	opacity: 1 !important;
+	visibility: visible !important;
+	padding: 0.85rem 0.95rem;
+	background: linear-gradient(to top, rgba(3, 12, 17, 0.96), rgba(3, 12, 17, 0.55) 70%, transparent);
+	color: #ffffff !important;
+	text-align: left;
+}
+
+.memories-page .memory-caption strong,
+.memories-page .memory-caption span,
+.memories-page .memory-caption small {
+	display: block;
+	color: #ffffff !important;
+}
+
+/* High-contrast editorial hero inspired by the reference
+#page-wrapper.editorial-theme {
+	background: #0b0d10;
+}
+
+.editorial-theme #banner {
+	background: radial-gradient(circle at 75% 35%, rgba(245, 196, 0, 0.12), transparent 45%), #0b0d10;
+	padding: 6rem 2rem 4rem;
+}
+
+.editorial-hero {
+	max-width: 1120px;
+	margin: 0 auto;
+	display: grid;
+	grid-template-columns: 1.25fr 0.9fr;
+	gap: 3rem;
+	align-items: center;
+	text-align: left;
+}
+
+.editorial-eyebrow {
+	font-size: 0.78rem;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: #cbd5e1;
+	margin-bottom: 0.9rem;
+}
+
+.editorial-hero h2 {
+	font-size: clamp(2.4rem, 5vw, 4.2rem);
+	line-height: 1.03;
+	font-weight: 800;
+	color: #ffffff;
+	margin-bottom: 1.1rem;
+}
+
+.editorial-hero p {
+	color: #cbd5e1;
+	font-size: 1.05rem;
+	line-height: 1.65;
+	max-width: 46ch;
+}
+
+.editorial-cta {
+	display: inline-block;
+	margin-top: 1.5rem;
+	padding: 0.85rem 1.8rem;
+	border-radius: 999px;
+	background: #facc15;
+	color: #111317 !important;
+	font-weight: 800;
+	text-decoration: none;
+}
+
+.editorial-media img {
+	width: 100%;
+	border-radius: 14px;
+	border: 1px solid rgba(255, 255, 255, 0.14);
+	box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+	display: block;
+}
+
+@media (max-width: 860px) {
+	.editorial-hero {
+		grid-template-columns: 1fr;
+	}
+} */
