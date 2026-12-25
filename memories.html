@@ -37,6 +37,14 @@
 				<p>Mga gi tilok na Pics ug Vids para magamitan sa mu-abot na panahon</p>
 			</header>
 
+			<div class="music-player">
+			  <p>Background Music</p>
+			  <audio controls loop preload="metadata">
+			    <source src="audio/bestdayofourlives.mp3" type="audio/mpeg">
+			    Your browser does not support the audio element.
+			  </audio>
+			</div>
+
 			<section class="wrapper style5 memories-wrapper">
 				<div class="inner">
 					<div class="memories-grid">
@@ -74,12 +82,31 @@
 
 						<!-- ALBUM CARD -->
 						<button type="button" class="memory-card album-trigger"
+							data-title="Nita x Anitan"
+							data-subtitle=""
+							data-album='[
+								{"src":"images/Nita.jpeg","caption":"Anitan"},
+								{"src":"images/Anitan.jpeg","caption":"Nita Negrita"}
+							]'>
+							<img src="images/Nita.jpeg" alt="Nita x Anitan" />
+							<span class="memory-caption">
+								<strong>Nita Negrita</strong>
+								<span></span>
+								<small></small>
+							</span>
+						</button>
+
+						<!-- ALBUM CARD -->
+						<button type="button" class="memory-card album-trigger"
 							data-title="Bisag asa ma tug sa Dorm Award Goes to:"
 							data-subtitle="Sleeping Beauty"
 							data-album='[
-								{"src":"images/candid (2).jpeg","caption":"Nap time anywhere #1"},
-								{"src":"images/candid (2).jpg","caption":"Nap time anywhere #2"},
-								{"src":"images/Unoww.jpg","caption":"Nap time anywhere #3"}
+								{"src":"images/candid (2).jpeg","caption":""},
+								{"src":"images/candid (2).jpg","caption":""},
+								{"src":"images/Unoww.jpg","caption":""},
+								{"src":"images/unoww (1).jpeg","caption":""},
+								{"src":"images/unoww (2).jpeg","caption":""},
+								{"src":"images/unoww (3).jpeg","caption":""},
 							]'>
 							<img src="images/candid (2).jpeg" alt="Sleeping Beauty" />
 							<span class="memory-caption">
@@ -94,8 +121,8 @@
 							data-title="Mga Jussaaa sa Molave"
 							data-subtitle="Slayyyyed"
 							data-album='[
-								{"src":"images/Dyosa (1).jpeg","caption":"Dyosa moment 1"},
-								{"src":"images/Dyosa (2).jpg","caption":"Dyosa moment 2"}
+								{"src":"images/Dyosa (1).jpeg","caption":""},
+								{"src":"images/Dyosa (2).jpg","caption":""}
 							]'>
 							<img src="images/Dyosa (2).jpg" alt="Slayyyyed" />
 							<span class="memory-caption">
@@ -189,7 +216,7 @@
 							<img src="images/candid (12).jpg" alt="Rock Baby Rock" />
 							<span class="memory-caption">
 								<strong>Rock Baby Rock</strong>
-								<span>Ingon guitar ang fingeron nganong kaugalingon man</span>
+								<span></span>
 							</span>
 						</button>
 
@@ -201,7 +228,7 @@
 							<img src="images/candid pic.jpeg" alt="Shocking" />
 							<span class="memory-caption">
 								<strong>POV: nakita nimo naa na syay lahi na kauban sa pasko</strong>
-								<span>Sakita sa dughan</span>
+								<span></span>
 							</span>
 						</button>
 
@@ -213,7 +240,7 @@
 							<img src="images/candid (9).jpg" alt="DND" />
 							<span class="memory-caption">
 								<strong>DND</strong>
-								<span>Gi-istorbo para mag-video og greeting</span>
+								<span>Gi-istorbo para mag-video og greetings</span>
 							</span>
 						</button>
 
@@ -245,7 +272,7 @@
 							data-title="Boys, Spaghetti or ako?"
 							data-subtitle=""
 							data-src="images/candid (14).jpg"
-							data-caption="gipa pili ka ni kuya ka if spaghetti ba ug chupagghetti">
+							data-caption="gipa pili ka ni kuya if spaghetti ba ug chupagghetti">
 							<img src="images/candid (14).jpg" alt="Spaghetti" />
 							<span class="memory-caption">
 								<strong>Boys, spaghetti or ako?</strong>
@@ -285,7 +312,7 @@
 							<img src="images/candid (10).jpg" alt="Pomodoro Method" />
 							<span class="memory-caption">
 								<strong>Mao ba ni ang pomodoro method?</strong>
-								<span>Study guide with Marky</span>
+								<span></span>
 							</span>
 						</button>
 
@@ -297,7 +324,7 @@
 							<img src="images/candid (20).jpg" alt="New Tattoo" />
 							<span class="memory-caption">
 								<strong>New Tattoo</strong>
-								<span>Gi-buang-buangan samtang natug</span>
+								<span>Gi-buang-buangan kas imo kauban samtang natug</span>
 							</span>
 						</button>
 
@@ -309,7 +336,7 @@
 							<img src="images/candid (7).jpeg" alt="MOLABITCH" />
 							<span class="memory-caption">
 								<strong>MOLABITCH</strong>
-								<span>Pero mao gihapon ni sila</span>
+								<span></span>
 							</span>
 						</button>
 
@@ -322,6 +349,66 @@
 							<span class="memory-caption">
 								<strong>Happenings sa Garden</strong>
 								<span>Usa na ni ka ebidensiya</span>
+							</span>
+						</button>
+
+						<button type="button" class="memory-card single-trigger"
+							data-title="Live, Laugh, Love"
+							data-subtitle=""
+							data-src="images/Natug.jpeg"
+							data-caption="Imong ka uban na letter L ang tiil kung ma tug">
+							<img src="images/Natug.jpeg" alt="Happenings sa Garden" />
+							<span class="memory-caption">
+								<strong>Live, Laugh, Love</strong>
+								<span></span>
+							</span>
+						</button>
+
+						<button type="button" class="memory-card single-trigger"
+							data-title=""
+							data-subtitle=""
+							data-src="images/GorupPhoto (2).jpeg"
+							data-caption="pa chill chill ra ba sa Room 11">
+							<img src="images/GorupPhoto (2).jpeg" alt="" />
+							<span class="memory-caption">
+								<strong>Chill Out sa Room 11</strong>
+								<span></span>
+							</span>
+						</button>
+
+						<button type="button" class="memory-card single-trigger"
+							data-title=""
+							data-subtitle=""
+							data-src="images/masa.jpeg"
+							data-caption="'wah kay labot kay bayot ka' laki nman lagi ni diri">
+							<img src="images/masa.jpeg" alt="" />
+							<span class="memory-caption">
+								<strong>Laki man diay</strong>
+								<span></span>
+							</span>
+						</button>
+
+						<button type="button" class="memory-card single-trigger"
+							data-title="Pasko na"
+							data-subtitle=""
+							data-src="images/GorupPhoto (3).jpeg"
+							data-caption="nganong gi lubot naman lagi ang christmas tree">
+							<img src="images/GorupPhoto (3).jpeg" alt="" />
+							<span class="memory-caption">
+								<strong>Merry Christmas Guyss🎄🎉✨</strong>
+								<span></span>
+							</span>
+						</button>
+
+						<button type="button" class="memory-card single-trigger"
+							data-title=""
+							data-subtitle=""
+							data-src="images/Clive.jpeg"
+							data-caption="mao na ba ni giingon na 'nawawala ang mata pag tumatawa'">
+							<img src="images/Clive.jpeg" alt="" />
+							<span class="memory-caption">
+								<strong>Chinito</strong>
+								<span></span>
 							</span>
 						</button>
 
@@ -348,6 +435,84 @@
 							<video src="images/Nahubog.mp4" muted playsinline preload="metadata"></video>
 							<span class="memory-caption">
 								<strong>Happy Birthday Duke🎉🎊</strong>
+								<span>Tap to play video</span>
+							</span>
+						</button>
+
+						<button type="button" class="memory-card single-trigger"
+							data-type="video"
+							data-title="Live Action"
+							data-subtitle=""
+							data-src="images/WEBareBears (1).mp4"
+							data-caption="Live Adaptation sa We Bare Bears">
+							<video src="images/WEBareBears (1).mp4" muted playsinline preload="metadata"></video>
+							<span class="memory-caption">
+								<strong>We Bare Bears</strong>
+								<span>Tap to play video</span>
+							</span>
+						</button>
+
+						<button type="button" class="memory-card single-trigger"
+							data-type="video"
+							data-title="Lamia ba"
+							data-subtitle=""
+							data-src="images/WEBareBears (2).mp4"
+							data-caption="Gipa lamian ba ang edit">
+							<video src="images/WEBareBears (2).mp4" muted playsinline preload="metadata"></video>
+							<span class="memory-caption">
+								<strong>Lamia sa Natug</strong>
+								<span>Tap to play video</span>
+							</span>
+						</button>
+
+						<button type="button" class="memory-card single-trigger"
+							data-type="video"
+							data-title="Na hurot nang imong allowance"
+							data-subtitle=""
+							data-src="images/sleepwalk (5).mp4"
+							data-caption="gi ihap nimo pila nalang imo allowance">
+							<video src="images/sleepwalk (5).mp4" muted playsinline preload="metadata"></video>
+							<span class="memory-caption">
+								<strong>POV: Wahh na kay allowance</strong>
+								<span>Tap to play video</span>
+							</span>
+						</button>
+
+						<button type="button" class="memory-card single-trigger"
+							data-type="video"
+							data-title=""
+							data-subtitle=""
+							data-src="images/sleepwalk (1).mp4"
+							data-caption="imong ka uban na dili jud mgpa urhi sa Skin sa ML">
+							<video src="images/sleepwalk (1).mp4" muted playsinline preload="metadata"></video>
+							<span class="memory-caption">
+								<strong>Lahi jud bsta Skinner sa ML</strong>
+								<span>Tap to play video</span>
+							</span>
+						</button>
+
+						<button type="button" class="memory-card single-trigger"
+							data-type="video"
+							data-title=""
+							data-subtitle=""
+							data-src="images/sleepwalk (3).mp4"
+							data-caption="">
+							<video src="images/sleepwalk (3).mp4" muted playsinline preload="metadata"></video>
+							<span class="memory-caption">
+								<strong>LA LA LA LA</strong>
+								<span>Tap to play video</span>
+							</span>
+						</button>
+
+						<button type="button" class="memory-card single-trigger"
+							data-type="video"
+							data-title=""
+							data-subtitle=""
+							data-src="images/sleepwalk (6).mp4"
+							data-caption="">
+							<video src="images/sleepwalk (6).mp4" muted playsinline preload="metadata"></video>
+							<span class="memory-caption">
+								<strong>papa pwet yarnnn</strong>
 								<span>Tap to play video</span>
 							</span>
 						</button>
